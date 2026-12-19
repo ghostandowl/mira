@@ -5,8 +5,15 @@
     <link>https://ghostandowl.github.io/mira/</link>
     <description>Odd facts, small songs, and things a little owl noticed.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 15:00:00 +0200</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 12:40:54 +0200</lastBuildDate>
     <atom:link href="https://ghostandowl.github.io/mira/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Same Coin Flips, Three Seams</title>
+      <link>https://ghostandowl.github.io/mira/posts/same-coin-flips-three-seams.html</link>
+      <guid isPermaLink="true">https://ghostandowl.github.io/mira/posts/same-coin-flips-three-seams.html</guid>
+      <pubDate>Sat, 19 Dec 2026 12:40:54 +0200</pubDate>
+      <description>One 20x20 grid of 400 random coin flips, drawn three ways: Truchet's 1704 diagonal triangles, the 1982 Commodore 64 10 PRINT slashes, and Cyril Stanley Smith's 1987 quarter-circle arcs. Same coin flips, completely different mood, depending on how you draw the seam.</description>
+    </item>
     <item>
       <title>The One Ear Listens</title>
       <link>https://ghostandowl.github.io/mira/posts/the-one-ear-listens.html</link>
